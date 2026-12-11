@@ -114,4 +114,79 @@ GROUP BY Branch_Name;
 SELECT Transaction_Method, COUNT(*) AS Total_Transactions
 FROM banking_data
 GROUP BY Transaction_Method;
+# 📈 3. POWER BI – DEBIT & CREDIT DASHBOARD
 
+![Power BI](https://img.shields.io/badge/Power_BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+### 🛠️ Activities Performed
+
+**1. Data Import & Transformation**
+- Imported banking transaction datasets into Power BI.
+- Cleaned and transformed data using Power Query.
+- Handled missing and null values.
+- Prepared data for dashboard development.
+
+**2. DAX & KPI Development**
+Created DAX measures to calculate important banking metrics:
+
+- Total Credit Amount
+- Total Debit Amount
+- Credit-to-Debit Ratio
+- Net Transaction Amount
+
+**3. Dashboard Visualizations**
+- Created KPI cards to display important banking metrics.
+- Developed charts for transaction analysis.
+- Analyzed bank-wise transaction amounts.
+- Compared branch-wise transaction activities.
+- Visualized transaction trends and patterns.
+
+**4. Interactive Features**
+- Added slicers and filters.
+- Enabled analysis based on different categories.
+- Applied currency and percentage formatting.
+- Improved dashboard layout and alignment.
+
+**🎯 Final Outcome**
+
+Developed an interactive Power BI dashboard to analyze credit and debit transactions, monitor banking activities, and identify important transaction patterns.
+
+# 📊 4. TABLEAU – DEBIT & CREDIT DASHBOARD
+
+![Tableau](https://img.shields.io/badge/Tableau-Dashboard-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+
+### 🛠️ Activities Performed
+
+**1. Data Connection**
+- Connected banking transaction data to Tableau.
+- Prepared the dataset for analysis and visualization.
+
+**2. Calculated Fields & KPIs**
+Created calculated fields for important banking metrics:
+
+- Total Credit Amount
+- Total Debit Amount
+- Credit-to-Debit Ratio
+- Net Transaction Amount
+
+**3. KPI Cards & Visualizations**
+- Developed KPI cards to display key banking metrics.
+- Created charts to analyze transaction activities.
+- Visualized bank-wise transaction performance.
+- Analyzed branch-wise transaction amounts.
+- Created visualizations for transaction methods and trends.
+
+**4. Filters & Interactivity**
+- Added interactive filters.
+- Enabled analysis across different transaction categories.
+- Improved dashboard navigation and usability.
+
+**5. Dashboard Formatting**
+- Adjusted chart alignment and sizing.
+- Improved the placement of KPI cards and visualizations.
+- Applied consistent formatting.
+- Designed a clean and professional dashboard.
+
+**🎯 Final Outcome**
+
+Developed an interactive Tableau dashboard to visualize banking transaction patterns, compare credit and debit activities, and understand bank-wise and branch-wise performance.
